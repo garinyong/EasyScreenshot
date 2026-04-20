@@ -1,0 +1,12 @@
+# CocoaPods
+Pods/
+
+# Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.hmap
+
+# macOS
+.DS_Store
